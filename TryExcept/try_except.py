@@ -1,3 +1,5 @@
+# try except block is used to handle the exceptions in python, it is used to catch the exceptions and handle them gracefully without crashing the program
+
 try:
     f= open('TryExcept/sample.txt','r')
 except Exception:
